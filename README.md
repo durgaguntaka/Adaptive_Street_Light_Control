@@ -95,11 +95,11 @@ Adaptive_street_light_control/
 │
 ├── source_code/
 │   ├── delay.c
-│   ├── interrupt_1.c
-│   ├── kpm_1.c
-│   ├── lcd_1.c
+│   ├── interrupt.c
+│   ├── kpm.c
+│   ├── lcd.c
 │   ├── main.c
-│   └── rtc_1.c
+│   └── rtc.c
 │
 └── README.md
 ```
@@ -125,14 +125,12 @@ The following modules have been implemented and tested:
 - Time-based lighting management.
 - Reduced unnecessary energy consumption.
 - Simple user interaction through a keypad.
-- Integrated microcontroller-based control system.
 
 ## 13. Future Enhancements
 
 - Wireless monitoring and control.
 - IoT-based street light management.
 - Energy consumption monitoring.
-- Fault detection and reporting.
 - Expansion to multiple street light sections.
 
 ## 14. Conclusion
@@ -141,7 +139,7 @@ The Adaptive Street Light Control System demonstrates the application of embedde
 
 ## 15. GitHub Repository
 
-This repository contains the source code, header files, block diagram, circuit diagram and project images.
+This repository contains the source code, header files, block diagram, circuit diagram and project image.
 
 **Project Repository:**  
 https://github.com/durgaguntaka/Adaptive_Street_Light_Control
