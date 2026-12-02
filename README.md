@@ -106,7 +106,7 @@ Adaptive_street_light_control/
 
 ## 10. Project Hardware Image
 
-![Project Hardware](Project_images/IMG_20261123_163124.jpg)
+![Project Hardware](Project_images/hardware_image.jpg)
 
 ## 11. Testing
 
