@@ -171,11 +171,11 @@ Adaptive_street_light_control/
 │   ├── kpm_defines.h
 │   ├── lcd.h
 │   ├── lcd_defines.h
-│   ├── rtc.h
+│  
 │   └── types.h
 │
 ├── Project_images/
-│   └── hardware_image.jpg
+│   └── hardware_connection.jpg
 │
 ├── source_code/
 │   ├── delay.c
