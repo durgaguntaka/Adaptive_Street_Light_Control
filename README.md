@@ -183,7 +183,7 @@ Adaptive_street_light_control/
 │   ├── kpm.c
 │   ├── lcd.c
 │   ├── main.c
-│   └── rtc.c
+│ 
 │
 └── README.md
 ```
