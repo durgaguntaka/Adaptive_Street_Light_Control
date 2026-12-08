@@ -175,7 +175,6 @@ Adaptive_street_light_control/
 │   ├── kpm_defines.h
 │   ├── lcd.h
 │   ├── lcd_defines.h
-│  
 │   └── types.h
 │
 ├── Project_images/
