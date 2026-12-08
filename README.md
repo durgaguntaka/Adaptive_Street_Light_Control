@@ -118,6 +118,7 @@ For example, the user can enter:
 When a key is pressed, the corresponding input is detected by the microcontroller, and the RTC values are updated according to the entered information.
 
 This feature provides flexibility in configuring the system without requiring external programming.
+
 7. Automatic Street Light Control
 The LPC2148 acts as the central controller and makes the final decision regarding street light operation.
 
@@ -132,6 +133,7 @@ Based on the programmed conditions:
 - The LDR reading helps the controller identify changes in surrounding illumination.
 - The RTC provides time-based control according to the programmed schedule.
 The LEDs are controlled through the LPC2148 GPIO output pins. The controller changes the corresponding output pin states to switch the LEDs ON or OFF.
+
 8. Continuous Monitoring and System Operation
 The entire process is repeated continuously while the system is powered ON.
 
