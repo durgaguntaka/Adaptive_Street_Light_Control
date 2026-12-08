@@ -58,7 +58,7 @@ This variation in resistance produces a corresponding change in the analog volta
 2. Analog-to-Digital Conversion (ADC)
 The LPC2148 microcontroller cannot directly process analog voltage signals using its digital processing unit. Therefore, its inbuilt 10-bit ADC is used to convert the analog voltage from the LDR circuit into a digital value.
 
-The ADC operates with a 10-bit resolution, producing digital values ranging from 0 to 1023.
+ The ADC operates with a 10-bit resolution, producing digital values ranging from 0 to 1023.
 - 0 represents the minimum ADC input voltage.
 - 1023 represents the maximum ADC input voltage.
 The converted digital value is read through the corresponding ADC data register. This value represents the relative light intensity detected by the LDR sensing circuit.
@@ -73,7 +73,7 @@ For example:
 Based on this comparison, the microcontroller determines the appropriate street light operating condition.
 
 Note: The exact ADC comparison direction depends on the LDR circuit connections. The threshold value can be adjusted according to the required sensitivity.
-4. Real-Time Clock (RTC) Operation
+ 4. Real-Time Clock (RTC) Operation
 The LPC2148 contains an inbuilt Real-Time Clock peripheral that maintains the current time and date information.
 
 The RTC provides the following information:
