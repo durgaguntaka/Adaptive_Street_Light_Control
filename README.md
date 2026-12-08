@@ -73,7 +73,8 @@ For example:
 Based on this comparison, the microcontroller determines the appropriate street light operating condition.
 
 Note: The exact ADC comparison direction depends on the LDR circuit connections. The threshold value can be adjusted according to the required sensitivity.
- 4. Real-Time Clock (RTC) Operation
+
+4. Real-Time Clock (RTC) Operation
 The LPC2148 contains an inbuilt Real-Time Clock peripheral that maintains the current time and date information.
 
 The RTC provides the following information:
@@ -88,6 +89,7 @@ The RTC is used to implement time-based street light control. The microcontrolle
 For example, a programmed condition such as HOUR >= 6 && HOUR < 18 can be used to identify daytime hours. Outside this period, the system identifies nighttime hours.
 
 The RTC allows the system to consider time information in addition to the illumination level detected by the LDR.
+
 5. LCD Display Interface
 A 16×2 Liquid Crystal Display (LCD) is interfaced with the LPC2148 to provide real-time monitoring of the system.
 
